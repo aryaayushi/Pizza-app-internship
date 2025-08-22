@@ -3,6 +3,13 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+// import "bootstrap-dark-5/dist/bootstrap-dark.css";
+
+
+// const InventoryRoutes = require("./Routes/Inventory12");
+// App.use("/api/Inventory12", InventoryRoutes);
+
+// import InventoryAdmin from "./Routes/InventoryAdmin"; /
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(

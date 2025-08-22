@@ -15,7 +15,7 @@ export default function Carousal() {
       <img src="https://img.freepik.com/free-photo/mixed-pizza-sausages-chicken-arugula-olives-cheese-pepper-top-view_141793-2398.jpg?semt=ais_hybrid&w=740" className="d-block w-100"  style ={{ filter:"brightness(30%)"}} alt="..."/>
     </div>
     <div class="carousel-item">
-      <img src="https://thumbs.dreamstime.com/b/delicious-pepperoni-pizza-melted-cheese-herbs-steam-delicious-pepperoni-pizza-melted-cheese-herbs-steam-ai-355674648.jpg" className="d-block w-100" style ={{ filter:"brightness(30%)"}} alt="..."/>
+      <img src="src/components/Images/davide-cantelli-jpkfc5_d-DI-unsplash.jpg" className="d-block w-100" style ={{ filter:"brightness(30%)"}} alt="..."/>
     </div>
     <div class="carousel-item">
       <img src="https://img.freepik.com/premium-photo/pizza-is-tray-with-fire-it_960117-533.jpg?semt=ais_hybrid&w=740" classNzme="d-block w-100" style ={{ filter:"brightness(30%)"}} alt="..."/>

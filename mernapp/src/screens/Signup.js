@@ -1,9 +1,9 @@
 import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 export default function Signup() {
    const [credentials,setcedentials]=useState({name:"",email:"",password:"",geolocation:""})
-
+const navigate = useNavigate();
     const handleSubmit= async(e)=>{
         e.preventDefault();
         console.log(JSON.stringify({name:credentials.name, email:credentials.email,password:credentials.password,location:credentials.geolocation}))
@@ -17,9 +17,12 @@ export default function Signup() {
         const json=await response.json()
         console.log(json);
 
-        if(!json.success){
-            alert("Enter Valid Credentials")
-        }
+        if (!json.success) {
+        alert("❌ Enter valid credentials or user already exists");
+      } else {
+        alert("✅ Submit successfully!");
+        navigate('/login');
+      }
 
     }
     const onChange=(event)=>{

@@ -1,7 +1,8 @@
 const mongoose = require('mongoose');
-const { Await } = require('react-router-dom');
+// const { Await } = require('react-router-dom');
 
-const mongoURI = "mongodb://localhost:27017/PizzaApp";
+// const mongoURI = "mongodb://localhost:27017/PizzaApp";
+const mongoURI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/PizzaApp';
 
 const mongoDB = async () => {
   try {
